@@ -1,0 +1,7 @@
+---
+tracked_regular_files: 37
+sampled_file_count: 3
+directories:
+  - id: DIR-001
+    repo_relative_path: scripts
+    tracked_entries: 3

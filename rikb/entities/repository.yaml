@@ -1,0 +1,23 @@
+---
+id: REPO-001
+type: repository
+name: jenkins-snyk-scan
+purpose: The first-pass source inventory establishes infrastructure as code.
+repository_type:
+  - infrastructure as code
+languages_by_file_extension:
+  Terraform: 5
+  Markdown: 4
+  Shell: 4
+  YAML: 1
+source_commit: eda9b38daa50ac27ddc3531a6aa62c3fc5fb85b6
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+  - EVID-004
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity
